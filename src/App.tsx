@@ -1,37 +1,31 @@
-import './styles/global.css'
-import './styles/theme.css'
+import { Container } from './components/Container';
+import { Heading } from './components/Heading';
+import { Logo } from './components/Logo';
+
+import './styles/global.css';
+import './styles/theme.css';
 
 export function App() {
   return (
     <>
-      <div className="container">
-        <div className="content">
-          <section>
-            <h1>Logo</h1>
-          </section>
-        </div>
-      </div>
-      <div className="container">
-        <div className="content">
-          <section>
-            <h1>Menu</h1>
-          </section>
-        </div>
-      </div>
-      <div className="container">
-        <div className="content">
-          <section>
-            <h1>Formulario</h1>
-          </section>
-        </div>
-      </div>
-      <div className="container">
-        <div className="content">
-          <section>
-            <h1>Footer</h1>
-          </section>
-        </div>
-      </div>
+      <Container>
+        <Logo />
+      </Container>
+      <Container>
+        <section>
+          <Heading>Menu</Heading>
+        </section>
+      </Container>
+      <Container>
+        <section>
+          <Heading>Formulario</Heading>
+        </section>
+      </Container>
+      <Container>
+        <section>
+          <Heading>Footer</Heading>
+        </section>
+      </Container>
     </>
-  )
+  );
 }
